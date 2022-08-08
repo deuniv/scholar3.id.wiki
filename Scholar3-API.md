@@ -32,7 +32,7 @@ Example Response:
             "value": "Bo Li"
         },
         {
-            "trait_type": "AndroId",
+            "trait_type": "ScholarId",
             "value": "1"
         }
     ],
