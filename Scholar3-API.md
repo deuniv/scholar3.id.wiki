@@ -21,7 +21,7 @@ We hope you like it and any feedback you have is extremely welcomed.
 
 # Get Profile By Scholar Id
 
-URL: https://api.scholar.me/scholar/{scholar_id}
+URL: https://api.scholar3.id/scholar/{scholar_id}
 
 Example Response:
 ```
